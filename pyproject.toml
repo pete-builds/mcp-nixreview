@@ -14,7 +14,7 @@ keywords = ["mcp", "nixos", "security", "cve", "kev", "fastmcp"]
 
 dependencies = [
     "fastmcp==4.2.6",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "uvicorn==0.55.0",
     "python-dotenv==1.2.4",
     "pydantic==2.14.4",
