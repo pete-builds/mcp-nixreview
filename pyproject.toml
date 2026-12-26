@@ -13,7 +13,7 @@ authors = [{ name = "pete-builds" }]
 keywords = ["mcp", "nixos", "security", "cve", "kev", "fastmcp"]
 
 dependencies = [
-    "fastmcp==4.2.10",
+    "fastmcp==4.2.11",
     "httpx==0.29.0",
     "uvicorn==0.58.0",
     "python-dotenv==1.2.4",
