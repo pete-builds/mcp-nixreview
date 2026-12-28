@@ -6,11 +6,11 @@ updates:
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     # A base-image version jump is a coordinated change, not a dependency bump:
     # the Dockerfile FROM tag, pyproject requires-python and ruff's target have to
     # move together. Dependabot moves only the first, and it reads as noise in
@@ -25,4 +25,4 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
